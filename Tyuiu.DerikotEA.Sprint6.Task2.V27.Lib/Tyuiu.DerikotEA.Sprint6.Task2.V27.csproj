@@ -13,7 +13,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Tyuiu.Tidzhanin.Sprint6.Task0.V25.Lib\Tyuiu.Tidzhanin.Sprint6.Task0.V25.Lib.csproj" />
+    <ProjectReference Include="..\Tyuiu.DerikotEA.Sprint6.Task2.V27.Lib\Tyuiu.DerikotEA.Sprint6.Task2.V27.Lib.csproj" />
   </ItemGroup>
 
 </Project>
